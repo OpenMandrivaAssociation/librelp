@@ -5,10 +5,10 @@
 Summary:	Reliable Event Logging Protocol (RELP) library
 Name:		librelp
 Version:	1.12.0
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		System/Libraries
-Url:		https://www.librelp.com/
+Url:		https://www.rsyslog.com/librelp-1-1-0/
 Source0:	http://download.rsyslog.com/librelp/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
